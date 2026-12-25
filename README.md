@@ -1,21 +1,73 @@
-# AurviOS · Community feedback
+<div align="center">
 
-[Official website / Web oficial](https://aurvios.org) · [X @AurviOS](https://x.com/AurviOS)
+<img src="https://aurvios.org/aurora-viva-social.jpg" alt="AurviOS · Aurora Viva" width="100%">
 
-[Installation guide / Guía de instalación](INSTALLATION.md) · [Release notes / Notas de lanzamiento](RELEASE-NOTES.md)
+# AurviOS
 
-## Welcome
+**A Living Desktop · Un escritorio vivo**
 
-Thank you for giving AurviOS Beta 1 a chance. This is an independent Linux project built with care, and an invitation to help improve it. It is an evaluation release; compatibility with every hardware configuration is not guaranteed.
+[Official website](https://aurvios.org/en/) · [Web oficial](https://aurvios.org/?lang=es) · [Beta 1](https://aurvios.org/en/) · [@AurviOS](https://x.com/AurviOS)
 
-Use [Issues](https://github.com/lezerquera/AurviOS-Feedback/issues) to share bugs, suggestions or experiences. For a bug report, please include the version, relevant hardware, steps to reproduce, and what you expected versus what happened. Please remove personal information, account details and credentials from screenshots or logs.
+[English](#english) · [Español](#español) · [Credits / Créditos](CREDITS.md)
 
-## Bienvenida
+</div>
 
-Gracias por darle una oportunidad a AurviOS Beta 1. Este es un proyecto Linux independiente, hecho con cariño y con el deseo de aprender de la comunidad. Es una versión de evaluación; no podemos garantizar compatibilidad con todos los equipos.
+## English
 
-Utiliza [Issues](https://github.com/lezerquera/AurviOS-Feedback/issues) para compartir incidencias, sugerencias o experiencias. Si detectas un fallo, indica la versión, el hardware relevante, los pasos para reproducirlo y qué esperabas que ocurriera. Retira datos personales, detalles de cuentas y credenciales de las capturas o registros.
+AurviOS is an independent Linux desktop based on Arch Linux and KDE Plasma Wayland. Its aim is to make the desktop feel alive, coherent and useful in everyday work: a system that observes its own state and helps you understand what needs attention.
 
-Cada opinión cuenta. ¡Gracias por ayudarnos a mejorar!
+- **Aurora Viva:** a shared visual identity across the desktop.
+- **Aurvi Mind:** local system assessment, guided assistance and supported procedures without requiring an AI model. Optional AI mode uses a configured provider; actions that require authorization remain under your control.
+- **Vigía & Senses:** local monitoring of system resources and relevant signals.
+- **Island:** contextual activity and notifications integrated into the desktop, designed to stay quiet when attention is not needed.
+- **Orbe:** the animated entry point to your applications and desktop.
 
-Luis Ernesto Zerquera Arcis · AurviOS
+### Try Beta 1
+
+This is a free evaluation release for x86_64. Hardware compatibility is not universal; try the Live session first and back up your data before installing.
+
+- [Download and verify the ISO](https://aurvios.org/en/)
+- [Installation and verification guide](INSTALLATION.md#english)
+- [Beta 1 release notes](RELEASE-NOTES.md#english)
+- [Share an issue or suggestion](https://github.com/lezerquera/AurviOS-Feedback/issues)
+
+### Help shape AurviOS
+
+I am Luis Ernesto Zerquera Arcis, a Linux enthusiast and the creator of AurviOS. I develop this project independently with the help of AI and with gratitude for the Linux community. Your experience matters: whether something works well, something goes wrong, or you have an idea for improvement.
+
+Please report your version, relevant hardware, what you expected, and what happened. Remove personal information and credentials from screenshots and logs.
+
+## Español
+
+AurviOS es un escritorio Linux independiente basado en Arch Linux y KDE Plasma Wayland. Busca que el escritorio se sienta vivo, coherente y útil en el día a día: un sistema que observa su propio estado y te ayuda a comprender qué merece tu atención.
+
+- **Aurora Viva:** una identidad visual común para todo el escritorio.
+- **Aurvi Mind:** valoración local, orientación y procedimientos admitidos sin necesidad de un modelo de IA. El modo IA es opcional y utiliza un proveedor configurado; las acciones que necesitan autorización permanecen bajo tu control.
+- **Vigía y Senses:** supervisión local de recursos y señales relevantes.
+- **Island:** actividad y notificaciones contextuales integradas, diseñadas para permanecer en silencio cuando no hace falta intervenir.
+- **Orbe:** el punto de entrada animado a tus aplicaciones y tu escritorio.
+
+### Prueba Beta 1
+
+Es una versión de evaluación gratuita para x86_64. No se garantiza compatibilidad con todo el hardware: prueba primero la sesión Live y respalda tus datos antes de instalar.
+
+- [Descargar y verificar la ISO](https://aurvios.org/?lang=es)
+- [Guía de instalación y verificación](INSTALLATION.md#español)
+- [Notas de Beta 1](RELEASE-NOTES.md#español)
+- [Compartir una incidencia o sugerencia](https://github.com/lezerquera/AurviOS-Feedback/issues)
+
+### Ayúdanos a construir AurviOS
+
+Soy Luis Ernesto Zerquera Arcis, un entusiasta de Linux y creador de AurviOS. Desarrollo este proyecto de forma independiente con el apoyo de la IA y agradecimiento a la comunidad Linux. Tu experiencia nos importa: tanto si algo funciona bien como si encuentras un problema o tienes una idea para mejorar.
+
+Indica tu versión, hardware relevante, qué esperabas y qué ocurrió. Retira datos personales y credenciales de capturas y registros.
+
+---
+
+**About this repository / Sobre este repositorio**
+
+This repository is the public community space for feedback and release documentation, not the complete source-code repository. Third-party components retain their respective licenses and credits. Arch Linux, KDE and Zen Browser are independent upstream projects; no endorsement is implied.
+
+Este repositorio es el espacio público de la comunidad y la documentación de lanzamiento, no el repositorio completo de código fuente. Los componentes de terceros conservan sus respectivas licencias y créditos. Arch Linux, KDE y Zen Browser son proyectos independientes; no se implica su respaldo.
+
+Thanks for giving AurviOS a chance. · Gracias por darle una oportunidad a AurviOS. 
