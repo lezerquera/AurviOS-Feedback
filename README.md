@@ -2,6 +2,8 @@
 
 [Official website / Web oficial](https://aurvios.org) · [X @AurviOS](https://x.com/AurviOS)
 
+[Installation guide / Guía de instalación](INSTALLATION.md) · [Release notes / Notas de lanzamiento](RELEASE-NOTES.md)
+
 ## Welcome
 
 Thank you for giving AurviOS Beta 1 a chance. This is an independent Linux project built with care, and an invitation to help improve it. It is an evaluation release; compatibility with every hardware configuration is not guaranteed.
