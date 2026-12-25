@@ -37,6 +37,8 @@ Compara el resultado con el archivo oficial; para autenticar la firma necesitas 
 
 Usa tu herramienta de creación de USB Live habitual siguiendo sus instrucciones. Si usas Ventoy, copia la ISO completa al USB Ventoy ya preparado. No necesitas unir fragmentos. Atención: preparar un USB de arranque por primera vez puede borrar sus datos. Selecciona el dispositivo correcto. Arranca desde el USB en el menú de arranque de tu equipo y prueba AurviOS. Si la sesión no funciona bien, no necesitas instalar para informar del problema.
 
+**Credenciales de la sesión Live:** el inicio de sesión es automático. Si aparece una solicitud de contraseña, el usuario temporal es `capsule-live` y la contraseña es `aurvios` (minúsculas). `sudo` no requiere contraseña en esta sesión. Estas credenciales son únicamente del entorno Live, no de tu instalación.
+
 ### 3. Instala
 
 Abre Calamares, elige idioma y zona horaria, revisa particiones y confirma únicamente si el resumen corresponde a lo que deseas conservar y cambiar. No selecciones borrar disco si quieres conservar otro sistema o información de ese disco. Al finalizar, reinicia y retira el USB cuando se indique. En la nueva sesión, Welcome te orienta. Las futuras actualizaciones se ofrecen mediante el sistema de paquetes y Aurvi Mind; revisa sus propuestas antes de autorizarlas. No es necesario reinstalar para cada actualización.
@@ -83,6 +85,8 @@ Compare the output with the published checksum. To authenticate the signature, u
 ### 2. Boot and explore
 
 Use your usual Live USB creation tool according to its instructions. With an already-prepared Ventoy USB, copy the complete ISO onto it. There are no fragments to combine. Warning: preparing a bootable USB for the first time may erase its contents. Select the correct device. Boot the USB from your computer’s boot menu and explore AurviOS. If the Live session does not work well, you can report that without installing.
+
+**Live session credentials:** sign-in is automatic. If a password is requested, the temporary username is `capsule-live` and the password is `aurvios` (lowercase). `sudo` does not require a password in this session. These credentials apply only to the Live environment, not your installed system.
 
 ### 3. Install
 
