@@ -1,0 +1,39 @@
+name: Share your experience · Contar tu experiencia
+description: What works on your hardware? · ¿Qué funciona en tu equipo?
+title: '[Feedback] '
+body:
+- type: markdown
+  attributes:
+    value: 'English and Spanish welcome. [Search existing issues](https://github.com/lezerquera/AurviOS-Feedback/issues?q=is%3Aissue) first. This report is public. Remove names, passwords, tokens and device identifiers from text, screenshots and logs.
+
+
+      Puedes escribir en español o inglés. [Busca reportes similares](https://github.com/lezerquera/AurviOS-Feedback/issues?q=is%3Aissue) antes de publicar. Este informe es público. Elimina nombres, contraseñas, claves e identificadores del equipo de textos, capturas y registros.'
+- type: input
+  id: version
+  attributes:
+    label: AurviOS version · Versión de AurviOS
+    placeholder: Beta 1
+  validations:
+    required: false
+- type: dropdown
+  id: session
+  attributes:
+    label: Session · Sesión
+    options:
+    - Live USB
+    - Installation · Instalación
+    - Installed system · Sistema instalado
+    - Virtual machine · Máquina virtual
+    - Other or unsure · Otra o no lo sé
+- type: input
+  id: hardware
+  attributes:
+    label: Relevant hardware · Hardware relevante
+    placeholder: CPU, GPU, RAM, Wi-Fi…
+- type: textarea
+  id: experience
+  attributes:
+    label: How did it go? · ¿Cómo te fue?
+    description: What worked well? What would you change? · ¿Qué funcionó bien? ¿Qué cambiarías?
+  validations:
+    required: true
