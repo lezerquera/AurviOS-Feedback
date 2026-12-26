@@ -8,11 +8,15 @@
 
 [Official website](https://aurvios.org/en/) · [Web oficial](https://aurvios.org/?lang=es) · [Beta 1](https://aurvios.org/en/) · [@AurviOS](https://x.com/AurviOS)
 
+**[Share feedback · Participa](https://github.com/lezerquera/AurviOS-Feedback/issues/new/choose)**
+
 [English](#english) · [Español](#español) · [Credits / Créditos](CREDITS.md)
 
 </div>
 
 ## English
+
+[Report a bug](https://github.com/lezerquera/AurviOS-Feedback/issues/new?template=01-bug.yml) · [Suggest an improvement](https://github.com/lezerquera/AurviOS-Feedback/issues/new?template=02-idea.yml) · [Share your experience](https://github.com/lezerquera/AurviOS-Feedback/issues/new?template=03-experience.yml)
 
 AurviOS is an independent Linux desktop based on Arch Linux and KDE Plasma Wayland. Its aim is to make the desktop feel alive, coherent and useful in everyday work: a system that observes its own state and helps you understand what needs attention.
 
@@ -38,6 +42,8 @@ I am Luis Ernesto Zerquera Arcis, a Linux enthusiast and the creator of AurviOS.
 Please report your version, relevant hardware, what you expected, and what happened. Remove personal information and credentials from screenshots and logs.
 
 ## Español
+
+[Informar de un fallo](https://github.com/lezerquera/AurviOS-Feedback/issues/new?template=01-bug.yml) · [Sugerir una mejora](https://github.com/lezerquera/AurviOS-Feedback/issues/new?template=02-idea.yml) · [Contar tu experiencia](https://github.com/lezerquera/AurviOS-Feedback/issues/new?template=03-experience.yml)
 
 AurviOS es un escritorio Linux independiente basado en Arch Linux y KDE Plasma Wayland. Busca que el escritorio se sienta vivo, coherente y útil en el día a día: un sistema que observa su propio estado y te ayuda a comprender qué merece tu atención.
 
