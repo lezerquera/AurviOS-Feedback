@@ -1,0 +1,46 @@
+name: Report a bug · Informar de un fallo
+description: Something went wrong · Algo salió mal
+title: '[Bug] '
+body:
+- type: markdown
+  attributes:
+    value: 'English and Spanish welcome. [Search existing issues](https://github.com/lezerquera/AurviOS-Feedback/issues?q=is%3Aissue) first. This report is public. Remove names, passwords, tokens and device identifiers from text, screenshots and logs.
+
+
+      Puedes escribir en español o inglés. [Busca reportes similares](https://github.com/lezerquera/AurviOS-Feedback/issues?q=is%3Aissue) antes de publicar. Este informe es público. Elimina nombres, contraseñas, claves e identificadores del equipo de textos, capturas y registros.'
+- type: input
+  id: version
+  attributes:
+    label: AurviOS version · Versión de AurviOS
+    placeholder: Beta 1
+  validations:
+    required: false
+- type: dropdown
+  id: session
+  attributes:
+    label: Session · Sesión
+    options:
+    - Live USB
+    - Installation · Instalación
+    - Installed system · Sistema instalado
+    - Virtual machine · Máquina virtual
+    - Other or unsure · Otra o no lo sé
+- type: input
+  id: hardware
+  attributes:
+    label: Relevant hardware · Hardware relevante
+    placeholder: CPU, GPU, RAM, Wi-Fi…
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce · Pasos para reproducirlo
+    description: What did you do? · ¿Qué hiciste?
+  validations:
+    required: true
+- type: textarea
+  id: result
+  attributes:
+    label: Expected and actual result · Resultado esperado y real
+    description: What did you expect? What happened instead? · ¿Qué esperabas y qué ocurrió?
+  validations:
+    required: true
