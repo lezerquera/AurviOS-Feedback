@@ -8,6 +8,8 @@
 
 [Official website](https://aurvios.org/en/) · [Web oficial](https://aurvios.org/?lang=es) · [Beta 1](https://aurvios.org/en/) · [@AurviOS](https://x.com/AurviOS)
 
+**[Source code · Código fuente](https://github.com/lezerquera/AurviOS/blob/main/SOURCE-INDEX.md)**
+
 **[Share feedback · Participa](https://github.com/lezerquera/AurviOS-Feedback/issues/new/choose)**
 
 [English](#english) · [Español](#español) · [Credits / Créditos](CREDITS.md)
@@ -33,6 +35,7 @@ This is a free evaluation release for x86_64. Hardware compatibility is not univ
 - [Download and verify the ISO](https://aurvios.org/en/)
 - [Installation and verification guide](INSTALLATION.md#english)
 - [Beta 1 release notes](RELEASE-NOTES.md#english)
+- [Explore the source code](https://github.com/lezerquera/AurviOS/blob/main/SOURCE-INDEX.md) — progressive source publication, with verification, file-specific licenses and documented limits.
 - [Share an issue or suggestion](https://github.com/lezerquera/AurviOS-Feedback/issues)
 
 ### Help shape AurviOS
@@ -60,6 +63,7 @@ Es una versión de evaluación gratuita para x86_64. No se garantiza compatibili
 - [Descargar y verificar la ISO](https://aurvios.org/?lang=es)
 - [Guía de instalación y verificación](INSTALLATION.md#español)
 - [Notas de Beta 1](RELEASE-NOTES.md#español)
+- [Explorar el código fuente](https://github.com/lezerquera/AurviOS/blob/main/SOURCE-INDEX.md) — publicación progresiva, con verificaciones, licencias por archivo y límites documentados.
 - [Compartir una incidencia o sugerencia](https://github.com/lezerquera/AurviOS-Feedback/issues)
 
 ### Ayúdanos a construir AurviOS
